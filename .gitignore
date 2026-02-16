@@ -1,0 +1,145 @@
+# ==========================================
+# Visual Studio / IDE
+# ==========================================
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Build Output
+# ==========================================
+bin/
+obj/
+out/
+dist/
+publish/
+*.o
+*.a
+*.lib
+*.exe
+*.dll
+*.pdb
+
+# ==========================================
+# NuGet
+# ==========================================
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+nuget.config
+
+# ==========================================
+# Entity Framework Core Migrations
+# ==========================================
+Migrations/
+
+# ==========================================
+# Local Database Files
+# ==========================================
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Environment & Configuration
+# ==========================================
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+appsettings.*.json
+!appsettings.json
+.env
+.env.local
+.env.*.local
+secrets.json
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+TestResults/
+*.trx
+coverage.cobertura.xml
+OpenCover/
+*.coverage
+.coverage/
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+Logs/
+*.log
+
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# ==========================================
+# Rider (JetBrains)
+# ==========================================
+.idea/
+.idea_modules/
+*.sln.iml
+riderModule.iml
+/.idea/workspace.xml
+
+# ==========================================
+# BenchmarkDotNet
+# ==========================================
+BenchmarkDotNet.Artifacts/
+
+# ==========================================
+# User Secrets
+# ==========================================
+**/appsettings.*.json
+!appsettings.json
+
+# ==========================================
+# Temporary Files
+# ==========================================
+*.tmp
+*.temp
+*.cache
+
+# ==========================================
+# Azure & Cloud
+# ==========================================
+.azure/
+local.settings.json
+
+# ==========================================
+# Node Modules (if frontend in same repo)
+# ==========================================
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# ==========================================
+# Visual Studio Code Extensions
+# ==========================================
+.vscode/extensions.json
+.vscode/launch.json
+.vscode/settings.json
+.vscode/tasks.json
